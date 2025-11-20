@@ -1,0 +1,28 @@
+---
+// src/pages/student/index.astro
+import StudentLayout from "@/layouts/evaluacion/satisfaccion/StudentLayout.astro";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/evaluacion/satisfaccion/ui/card";
+import { Button } from "@/components/evaluacion/satisfaccion/ui/button";
+---
+
+<StudentLayout title="Panel del Estudiante">
+  <div class="max-w-2xl mx-auto">
+    <Card>
+      <CardHeader className="text-center space-y-2">
+        <CardTitle className="text-2xl">
+          Bienvenido al Panel del Estudiante
+        </CardTitle>
+        <CardDescription>
+          Aqui puedes ver y responder las encuestas asignadas.
+        </CardDescription>
+      </CardHeader>
+      <CardContent className="flex justify-center pt-2">
+        <Button asChild size="lg">
+          <a href="/evaluacion/satisfaccion/student/surveys">
+            Ver encuestas disponibles
+          </a>
+        </Button>
+      </CardContent>
+    </Card>
+  </div>
+</StudentLayout>

@@ -1,0 +1,18 @@
+---
+import '../styles/tailwind.css';
+import Navbar from '@/components/evaluacion/satisfaccion/ui/Navbar';
+---
+
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Panel de Satisfacción Estudiantil</title>
+  </head>
+  <body class="bg-background text-foreground min-h-screen">
+    <Navbar />
+    <main class="p-6">
+      <slot />
+    </main>
+  </body>
+</html>

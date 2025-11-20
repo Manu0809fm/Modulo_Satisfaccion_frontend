@@ -1,0 +1,24 @@
+---
+// src/pages/student/surveys/index.astro
+import StudentLayout from "@/layouts/evaluacion/satisfaccion/StudentLayout.astro";
+import SurveysList from "@/components/evaluacion/satisfaccion/Student/SurveysList";
+
+
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/evaluacion/satisfaccion/ui/card";
+---
+
+<StudentLayout title="Encuestas Asignadas">
+  <div class="max-w-4xl mx-auto">
+    <Card>
+      <CardHeader>
+        <CardTitle className="text-xl">Encuestas disponibles</CardTitle>
+        <CardDescription>
+          A continuacion se muestran las encuestas disponibles para responder.
+        </CardDescription>
+      </CardHeader>
+      <CardContent>
+        <SurveysList client:load />
+      </CardContent>
+    </Card>
+  </div>
+</StudentLayout>

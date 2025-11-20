@@ -1,0 +1,8 @@
+---
+import AdminLayout from "@/layouts/evaluacion/satisfaccion/AdminLayout.astro";
+import EncuestasList from '@/components/evaluacion/satisfaccion/Admin/encuestas/EncuestasList';
+---
+
+<AdminLayout title="Encuestas">
+  <EncuestasList client:load />
+</AdminLayout>

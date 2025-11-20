@@ -1,0 +1,19 @@
+---
+import { SidebarProvider } from "@/components/evaluacion/satisfaccion/ui/ui/sidebar";
+import { AppSidebar } from "@/components/evaluacion/appSidebar";
+import { ModeToggle } from "@/components/evaluacion/ModeToggle";
+---
+
+<div class="flex h-screen min-h-screen bg-gray-100 dark:bg-gray-950 text-gray-900 dark:text-gray-100 transition-colors">
+  <SidebarProvider client:only="react">
+    <AppSidebar client:only="react" />
+   
+    <header class="flex justify-end p-4 bg-gray-50 dark:bg-gray-900 transition-colors">
+      <ModeToggle client:load />
+    </header>
+
+    <main class="flex-1 p-6 overflow-auto transition-colors">
+      <slot />
+    </main>
+  </SidebarProvider>
+</div>

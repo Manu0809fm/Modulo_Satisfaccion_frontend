@@ -1,0 +1,15 @@
+---
+// src/pages/student/surveys/[id].astro
+import StudentLayout from "@/layouts/evaluacion/satisfaccion/StudentLayout.astro";
+import SurveyAnswer from "@/components/evaluacion/satisfaccion/Student/SurveyAnswer";
+
+
+const { id } = Astro.params;
+---
+
+<StudentLayout title="Responder encuesta">
+  <div class="max-w-4xl mx-auto bg-white rounded-xl shadow-md p-8">
+    <h2 class="text-2xl font-bold text-gray-800 mb-6">Responder encuesta</h2>
+    <SurveyAnswer client:load surveyId={id} />
+  </div>
+</StudentLayout>
